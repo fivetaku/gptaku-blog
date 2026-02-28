@@ -1,0 +1,31 @@
+---
+import PluginCard from './PluginCard.astro';
+
+interface Plugin {
+  name: string;
+  description: string;
+  category: 'development' | 'productivity' | 'education';
+  installCommand: string;
+  repo: string;
+  icon?: string;
+}
+
+interface Props {
+  plugins: Plugin[];
+}
+
+const { plugins } = Astro.props;
+---
+
+<div class="not-content plugin-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 my-8">
+  {plugins.map((plugin) => (
+    <PluginCard
+      name={plugin.name}
+      description={plugin.description}
+      category={plugin.category}
+      installCommand={plugin.installCommand}
+      repo={plugin.repo}
+      icon={plugin.icon}
+    />
+  ))}
+</div>

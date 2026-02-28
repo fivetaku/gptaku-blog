@@ -1,0 +1,66 @@
+---
+title: "독스가이드 사용법"
+description: "독스가이드 플러그인 사용 예시와 주요 명령어"
+---
+
+## 빠른 시작
+
+슬래시 명령어를 외울 필요 없습니다. 한국어든 영어든 자연스럽게 물어보면 됩니다.
+
+```bash
+Next.js App Router 캐싱 공식문서 확인해줘
+```
+
+## 자연어로 물어보기 (추천)
+
+```bash
+Stripe webhook 설정하는 법 알려줘
+```
+
+```bash
+Prisma에서 relation 어떻게 쓰는지 공식문서 기반으로
+```
+
+```bash
+Explain FastAPI dependency injection from official docs
+```
+
+"공식문서", "official docs", "문서 확인" 같은 키워드가 있으면 자동으로 동작합니다. 키워드 없이 라이브러리 관련 질문을 해도 필요하다고 판단하면 공식문서를 가져옵니다.
+
+## /docs-guide 명령어 (직접 실행)
+
+```bash
+/docs-guide react useEffect
+/docs-guide next.js caching
+/docs-guide django ORM
+/docs-guide stripe webhooks
+```
+
+형식: `/docs-guide [라이브러리] [궁금한 내용]`
+
+## 응답 형식
+
+```
+[공식문서 기반 설명]
+
+[관련 코드 예제]
+
+---
+Source: https://react.dev/reference/react/useEffect
+(version: React 19 | method: llms.txt)
+```
+
+항상 출처 URL, 버전 정보, 어떤 방법으로 가져왔는지를 표시합니다. 문서를 직접 확인하고 싶으면 Source 링크를 클릭하면 됩니다.
+
+## 동작 방식
+
+`llms.txt`는 AI가 문서를 쉽게 읽을 수 있도록 만들어진 표준 형식입니다. 독스가이드는 이 파일을 통해 공식문서에 접근합니다.
+
+이 파일이 없는 사이트는 다음 순서로 자동 대체합니다:
+1. GitHub 소스
+2. sitemap.xml
+3. WebSearch
+
+## 문서를 못 가져오는 경우
+
+일부 사이트는 JavaScript로만 렌더링되어 내용을 읽을 수 없습니다 (예: Apple Developer, Oracle Docs). 이런 경우 AI 지식 기반으로 답변하되, "공식 문서에서 직접 확인하지 못했습니다"라고 알려줍니다.

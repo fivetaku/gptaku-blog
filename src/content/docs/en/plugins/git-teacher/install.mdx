@@ -1,0 +1,38 @@
+---
+title: "git-teacher Installation"
+description: "How to install and set up git-teacher"
+---
+
+## Install from Marketplace
+
+```bash
+# Register marketplace (first time only)
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+
+# Install the plugin
+/plugin install git-teacher
+```
+
+## Requirements
+
+- **Claude Code CLI**
+
+No additional dependencies. git-teacher will help you install Git and GitHub CLI as part of its setup process if they're not already installed.
+
+## Update
+
+When the plugin is updated, pull the latest version:
+
+```bash
+/plugin update
+```
+
+Restart Claude Code after installing or updating.
+
+## Quick Start
+
+```bash
+/git-teacher setup
+```
+
+This runs the onboarding flow: installs Git if needed, connects your GitHub account, and creates your first project folder.

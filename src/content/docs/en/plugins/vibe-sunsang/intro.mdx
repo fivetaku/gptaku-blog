@@ -1,0 +1,50 @@
+---
+title: "Vibe Sunsang Introduction"
+description: "AI mentor agent that analyzes your Claude Code conversations"
+---
+
+**Vibe Sunsang** is an AI mentor agent for vibe coders. It automatically collects, converts, and analyzes all your Claude Code conversations to help you become a better AI collaborator.
+
+## Who Is This For?
+
+- Vibe coders who build with AI without traditional development experience
+- Anyone wondering "What am I doing wrong?" when working with AI
+- Users who want to review their weekly work and improve their AI skills
+- People stuck in a loop of telling AI "fix it" over and over
+
+## How It Works
+
+```
+Claude Code conversation logs (JSONL)
+        ↓ Auto-convert
+Readable Markdown files
+        ↓ Analyze
+Mentoring / Growth reports / Pattern discovery
+```
+
+Claude Code stores every conversation as JSONL files in `~/.claude/projects/`. Vibe Sunsang converts these into readable Markdown, organizes them by project, and analyzes your request patterns, mistake habits, and growth indicators.
+
+## Workspace Types
+
+Vibe Sunsang classifies each project by its purpose and applies different analysis criteria:
+
+| Type | Purpose | Level System |
+|------|---------|-------------|
+| **Builder** | Coding/development | Observer → Conductor |
+| **Explorer** | Research/Q&A/learning | Asker → Scholar |
+| **Designer** | Planning/ideation | Dreamer → Visionary |
+| **Operator** | Task automation | User → Automator |
+
+## Level System
+
+Your AI collaboration skill is diagnosed across 5 levels:
+
+| Level | Name | Characteristics |
+|-------|------|----------------|
+| 1 | **Observer** | Only asks "build this", accepts results as-is |
+| 2 | **Questioner** | Starts asking "why?" |
+| 3 | **Collaborator** | Makes specific requests, asks about alternatives |
+| 4 | **Orchestrator** | Splits tasks, drives verification |
+| 5 | **Conductor** | Orchestrates multiple AIs, makes technical decisions |
+
+Level names vary by workspace type (e.g., Explorer uses Asker → Scholar).

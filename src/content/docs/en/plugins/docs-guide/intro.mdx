@@ -1,0 +1,53 @@
+---
+title: "docs-guide Introduction"
+description: "Fetch and explain any library's official documentation"
+---
+
+**docs-guide** fetches official documentation from any library's website and gives you accurate, source-backed answers. Instead of relying on AI memory (which can be outdated or wrong), it reads the actual docs and cites its sources.
+
+## Who Is This For?
+
+- Developers who want accurate, up-to-date answers about libraries and frameworks
+- Anyone tired of AI giving outdated or hallucinated API information
+- Users who want source URLs with every answer for verification
+
+## The Problem It Solves
+
+Claude Code has a built-in `claude-code-guide` agent, but it only fetches Claude Code's own documentation. When you ask about React, Next.js, Django, Stripe, or any other library — it relies on training data that may be outdated.
+
+docs-guide connects directly to official documentation sites for **68+ libraries**, and can auto-discover documentation for libraries not in the built-in list.
+
+## How It Works
+
+```
+"Explain React useEffect from official docs"
+        ↓
+1. Access react.dev/llms.txt → get page index
+        ↓
+2. Find useEffect-related page URLs
+        ↓
+3. Fetch actual documentation content
+        ↓
+4. Explain with code examples + source URL
+```
+
+The plugin uses `llms.txt`, a standard format that makes documentation AI-readable. For sites without it, docs-guide falls back to GitHub source, sitemap.xml, or WebSearch.
+
+## Supported Libraries
+
+| Category | Libraries |
+|----------|-----------|
+| Frontend | React, Next.js, Vue, Svelte, Angular, Astro, Nuxt |
+| Backend | Django, Hono |
+| Database | Prisma, Supabase, Drizzle ORM, MongoDB, Redis |
+| Payments/Auth | Stripe, Clerk, Auth0 |
+| Cloud | Vercel, Docker, AWS, Cloudflare, Netlify |
+| AI/ML | LangChain, CrewAI, OpenAI, Mistral |
+| Build Tools | Vite, Vitest, Bun, Deno, Turborepo |
+| Mobile | React Native, Expo |
+
+Libraries not on this list are still supported if their official site has an `llms.txt` file. Otherwise, docs-guide uses WebSearch as a fallback.
+
+## Auto Version Detection
+
+docs-guide reads your project's `package.json`, `requirements.txt`, or equivalent files to detect installed versions. If you have `"next": "15.1.0"`, it fetches Next.js 15 docs — not an older version.

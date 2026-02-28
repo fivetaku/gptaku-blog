@@ -1,0 +1,11 @@
+id: vibe-sunsang
+name: "바선생"
+nameEn: "Vibe Sunsang"
+description: "바이브코더를 위한 AI 멘토 — 대화 분석으로 성장 코칭"
+descriptionEn: "AI mentor for vibe coders — conversation analysis and growth coaching"
+category: "education"
+version: "0.5.0"
+repo: "https://github.com/fivetaku/gptaku-plugins"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins vibe-sunsang"
+tags: ["mentor", "growth", "coaching", "retrospective", "vibe-coding"]
+featured: false

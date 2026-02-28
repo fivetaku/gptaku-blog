@@ -1,0 +1,11 @@
+id: pumasi
+name: "품앗이"
+nameEn: "Pumasi"
+description: "Claude가 PM, Codex CLI가 병렬 개발자 — 대규모 코딩 작업을 동시에 수행"
+descriptionEn: "Parallel coding orchestration — Claude as PM, Codex CLI instances as parallel developers"
+category: "development"
+version: "0.5.0"
+repo: "https://github.com/fivetaku/gptaku-plugins"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins pumasi"
+tags: ["codex", "parallel", "orchestration", "multi-agent", "delegation"]
+featured: true

@@ -1,0 +1,75 @@
+---
+title: "Show Me The PRD Usage"
+description: "How to use Show Me The PRD to generate design documents"
+---
+
+## Quick Start
+
+```bash
+/show-me-the-prd I want to build a photo organizer app
+```
+
+The plugin will start an interview to understand your vision, then generate 4 design documents.
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
+| `/show-me-the-prd [idea]` | Start interview and generate PRD |
+| `/show-me-the-prd` | Interactive menu |
+
+## Natural Language Triggers
+
+- "Make me a PRD"
+- "Plan an app for me"
+- "Help me plan [idea]"
+- "I want to build [idea]"
+
+## The Interview Process
+
+The interview follows a natural flow. Each question includes explanations so you can make informed decisions without technical knowledge.
+
+### Step 1: Idea Exploration
+
+"What do you want to build? Who will use it?"
+
+You describe your idea in plain language. The plugin asks follow-up questions to understand the scope.
+
+### Step 2: Feature List
+
+The plugin researches similar apps and presents a feature list. Each feature shows:
+
+- What it does
+- How complex it is (Simple / Moderate / Complex)
+- Whether it's recommended for the first version
+
+### Step 3: Data Structure
+
+Based on your features, the plugin automatically identifies what data your app needs to store and how it relates.
+
+### Step 4: Phase Splitting
+
+Instead of building everything at once, your project gets split into phases. Each phase is a shippable milestone.
+
+### Step 5: Tech Selection
+
+The plugin researches current tools and frameworks, then recommends a tech stack with reasoning.
+
+### Step 6: Document Generation
+
+All 4 documents are generated in a `PRD/` directory:
+
+```
+PRD/
+├── 01_PRD.md              # Product Requirements Document
+├── 02_DATA_MODEL.md       # Data Model (conceptual ERD)
+├── 03_PHASES.md           # Phase plan + starter prompts
+├── 04_PROJECT_SPEC.md     # Project Spec (AI behavior rules)
+└── README.md              # Navigation guide
+```
+
+## Using the Output
+
+The most important document is **04_PROJECT_SPEC.md** — share this with your AI coding assistant every time you start a new task. It contains the rules and constraints that keep the AI on track.
+
+The **03_PHASES.md** includes starter prompts for each phase, so you can copy-paste them directly into Claude Code to begin implementation.

@@ -1,0 +1,86 @@
+---
+title: GPTaku Plugins
+description: Plugin ecosystem for Claude Code
+template: splash
+hero:
+  tagline: "7 plugins to supercharge Claude Code"
+  actions:
+    - text: Browse Plugins
+      link: /en/plugins/kkirikkiri/intro/
+      icon: right-arrow
+    - text: GitHub
+      link: https://github.com/fivetaku
+      icon: external
+      variant: minimal
+---
+
+import Hero from '../../../components/Hero.astro';
+import PluginGrid from '../../../components/PluginGrid.astro';
+
+<Hero
+  title="Supercharge Claude Code"
+  description="GPTaku Plugins is an open-source plugin collection for Claude Code. From multi-agent team orchestration to deep research and PRD generation — install with a single command."
+  ctaText="Get Started"
+  ctaLink="/en/plugins/kkirikkiri/intro/"
+/>
+
+## Plugin Catalog
+
+<PluginGrid plugins={[
+  {
+    name: "kkirikkiri",
+    description: "Auto-compose AI agent teams from natural language. Research, development, analysis, and content teams assembled automatically.",
+    category: "productivity",
+    installCommand: "claude mcp add kkirikkiri -- npx -y @anthropic-ai/claude-code-mcp@latest",
+    repo: "https://github.com/fivetaku/kkirikkiri",
+    icon: "🐥"
+  },
+  {
+    name: "pumasi",
+    description: "Claude as PM, Codex CLI as parallel developers. 7-phase workflow for parallel coding orchestration.",
+    category: "development",
+    installCommand: "/install pumasi",
+    repo: "https://github.com/fivetaku/gptaku_plugins",
+    icon: "🤝"
+  },
+  {
+    name: "Show Me The PRD",
+    description: "Interview-driven PRD generator. From one sentence to 4 design documents (PRD, data model, phases, project spec).",
+    category: "productivity",
+    installCommand: "/install show-me-the-prd",
+    repo: "https://github.com/fivetaku/gptaku_plugins",
+    icon: "📋"
+  },
+  {
+    name: "Deep Research",
+    description: "AI-powered deep research with multi-agent source verification, 7-phase pipeline, and structured report generation.",
+    category: "productivity",
+    installCommand: "/install deep-research",
+    repo: "https://github.com/fivetaku/gptaku_plugins",
+    icon: "🔬"
+  },
+  {
+    name: "docs-guide",
+    description: "Fetch and explain official documentation using the llms.txt pattern. Instant reference for any library's latest docs.",
+    category: "development",
+    installCommand: "/install docs-guide",
+    repo: "https://github.com/fivetaku/gptaku_plugins",
+    icon: "📖"
+  },
+  {
+    name: "git-teacher",
+    description: "Git/GitHub onboarding for non-developers. 5-phase learning with cloud folder analogy and Korean support.",
+    category: "education",
+    installCommand: "/install git-teacher",
+    repo: "https://github.com/fivetaku/gptaku_plugins",
+    icon: "🎓"
+  },
+  {
+    name: "vibe-sunsang",
+    description: "AI mentor for vibe coders. Analyzes Claude Code conversations and provides growth coaching across 4 workspace types.",
+    category: "education",
+    installCommand: "/install vibe-sunsang",
+    repo: "https://github.com/fivetaku/gptaku_plugins",
+    icon: "🧑‍🏫"
+  }
+]} />

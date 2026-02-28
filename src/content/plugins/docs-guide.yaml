@@ -1,0 +1,11 @@
+id: docs-guide
+name: "독스가이드"
+nameEn: "docs-guide"
+description: "아무 라이브러리의 공식문서를 가져와서 정확하게 설명해주는 플러그인"
+descriptionEn: "Fetch and explain official documentation for any library using llms.txt pattern"
+category: "development"
+version: "0.5.0"
+repo: "https://github.com/fivetaku/gptaku-plugins"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins docs-guide"
+tags: ["documentation", "llms-txt", "official-docs", "guide"]
+featured: true

@@ -1,0 +1,77 @@
+---
+title: "docs-guide Usage"
+description: "How to use docs-guide to fetch official documentation"
+---
+
+## Quick Start
+
+You don't need to memorize commands. Just ask naturally:
+
+```
+Explain Next.js App Router caching from official docs
+```
+
+```
+How do I set up Stripe webhooks? Check the official docs
+```
+
+```
+Explain FastAPI dependency injection from official docs
+```
+
+Keywords like "official docs", "from the docs", or "documentation" automatically trigger docs-guide. Even without keywords, if docs-guide determines official documentation would help, it fetches it automatically.
+
+## Slash Command
+
+```bash
+/docs-guide [library] [topic]
+```
+
+Examples:
+
+```bash
+/docs-guide react useEffect
+/docs-guide next.js caching
+/docs-guide django ORM
+/docs-guide stripe webhooks
+```
+
+## Response Format
+
+Every response follows this structure:
+
+```
+[Explanation based on official documentation]
+
+[Relevant code examples]
+
+---
+Source: https://react.dev/reference/react/useEffect
+(version: React 19 | method: llms.txt)
+```
+
+You always get:
+- **Source URL** — click to verify in the original docs
+- **Version info** — which version the docs apply to
+- **Fetch method** — how the documentation was retrieved
+
+## How Documentation Is Fetched
+
+docs-guide tries multiple strategies in order:
+
+1. **llms.txt** — A standard AI-readable index on the library's official site
+2. **GitHub source** — Falls back to the library's GitHub repository
+3. **sitemap.xml** — Uses the site's sitemap to find relevant pages
+4. **WebSearch** — Last resort: searches the web for official documentation
+
+## Limitations
+
+Some sites render content entirely with JavaScript, making it impossible to read the raw content (e.g., Apple Developer, Oracle Docs). In these cases, docs-guide falls back to AI knowledge and explicitly notes that it couldn't verify from official documentation.
+
+## Components
+
+| Type | Name | Role |
+|------|------|------|
+| Agent | `docs-guide` | Core engine: access docs site, read content, explain |
+| Skill | `docs-knowledge` | llms.txt pattern knowledge + 68-site URL database |
+| Command | `/docs-guide` | Manual trigger slash command |

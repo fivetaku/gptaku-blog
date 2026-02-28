@@ -1,0 +1,43 @@
+---
+title: "딥리서치 설치"
+description: "딥리서치 플러그인 설치 방법과 요구사항"
+---
+
+## 설치 방법
+
+### 1. 마켓플레이스 등록 (처음 한 번만)
+
+```bash
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+```
+
+### 2. 플러그인 설치
+
+```bash
+/plugin install deep-research
+```
+
+## 요구사항
+
+- **Claude Code CLI**
+- **웹 검색 도구** (WebSearch 빌트인 또는 MCP 서버)
+
+### 권장 MCP 서버 (선택)
+
+웹 검색 MCP 서버가 설치되어 있으면 더 풍부한 검색 결과를 얻을 수 있습니다:
+
+- Firecrawl
+- Google Search MCP
+- Exa Search
+
+없어도 Claude Code 기본 WebSearch로 동작합니다.
+
+## 업데이트
+
+플러그인이 업데이트되면 아래 명령어로 최신 버전을 받을 수 있습니다:
+
+```bash
+/plugin update
+```
+
+설치/업데이트 후에는 Claude Code를 **재시작**하세요.

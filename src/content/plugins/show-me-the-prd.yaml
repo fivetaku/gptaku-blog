@@ -1,0 +1,11 @@
+id: show-me-the-prd
+name: "쇼미더피알디"
+nameEn: "Show Me The PRD"
+description: "인터뷰 기반 PRD 생성기 — 한 문장 아이디어에서 4종 디자인 문서까지"
+descriptionEn: "Interview-driven PRD generator — from one sentence to 4 design documents"
+category: "productivity"
+version: "0.5.0"
+repo: "https://github.com/fivetaku/gptaku-plugins"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins show-me-the-prd"
+tags: ["prd", "product-requirements", "vibe-coding", "interview", "planning"]
+featured: true

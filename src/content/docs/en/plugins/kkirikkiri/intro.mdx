@@ -1,0 +1,74 @@
+---
+title: "kkirikkiri Introduction"
+description: "Auto-compose AI agent teams from natural language"
+---
+
+Build AI agent teams with a single sentence. **kkirikkiri** automatically assembles and runs Claude Code Agent Teams from natural language commands like "build me a research team."
+
+## Who Is This For?
+
+- Developers who want to use Claude Code Agent Teams but find team composition difficult
+- Anyone who needs AI teams for research, development, analysis, or content tasks
+- Users who want to combine Codex CLI, Gemini CLI, and Claude into a unified team
+- Teams that need automatic quality verification with retry logic
+
+## How It Works
+
+Say something like "make me a research team" and kkirikkiri handles the rest:
+
+```
+Natural language input
+    → Intent recognition (preset matching)
+    → Interview (2-3 questions)
+    → Environment scan (CLI tools, integrations, agent detection)
+    → Cost/time estimate
+    → Team composition proposal + confirmation
+    → Agent Teams execution
+    → Quality verification (auto-judgment)
+    → Result report
+```
+
+## Key Concepts
+
+### The Team Lead Rule
+
+- The team lead is always the smartest AI (Opus)
+- The lead never writes code — only plans, assigns, and verifies
+- Each team member has a strictly separated role
+
+### Four Presets
+
+| Preset | Triggers | Default Composition |
+|--------|----------|-------------------|
+| Research | research, investigate, find | Lead + 2 Researchers |
+| Development | build, implement, create | Lead + 2 Developers |
+| Analysis | analyze, explore, assess | Lead + 2 Explorers |
+| Content | write, document, README | Lead + Writer + Reviewer |
+
+Presets are just starting points. The actual team varies based on your interview answers and environment.
+
+### Shared Memory
+
+Teams record their work in a `.kkirikkiri/` directory:
+
+| File | Purpose |
+|------|---------|
+| `TEAM_PLAN.md` | Task plan, role assignments, goals |
+| `TEAM_PROGRESS.md` | Progress tracking, completed/pending items |
+| `TEAM_FINDINGS.md` | Discoveries, failed approaches (DEAD_ENDS) |
+
+When you swap teams, these files persist so the new team picks up where the last one left off.
+
+### Multi-Model Teams
+
+kkirikkiri can mix Claude, Codex CLI, and Gemini CLI into a single team. It auto-optimizes based on installed tools — and works fine with Claude alone if that's all you have.
+
+### Verification Loop (Up to 3 Rounds)
+
+If Round 1 results fall short, the system automatically retries:
+
+| Round | Strategy |
+|-------|----------|
+| Round 1 | Original team works on the task |
+| Round 2 | Auto-selects: keep team (A) / full swap (B) / partial swap (C) |
+| Round 3 | Forces a completely new team composition |

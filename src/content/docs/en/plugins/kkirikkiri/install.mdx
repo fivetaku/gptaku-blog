@@ -1,0 +1,59 @@
+---
+title: "kkirikkiri Installation"
+description: "How to install and set up kkirikkiri"
+---
+
+## Install from Marketplace
+
+```bash
+/plugin marketplace add https://github.com/fivetaku/gptaku-plugins
+/plugin install kkirikkiri
+```
+
+## Requirements
+
+### Required
+
+- **Claude Code** (latest version)
+- **Agent Teams enabled**:
+  ```json
+  // ~/.claude/settings.json
+  {
+    "env": {
+      "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+    }
+  }
+  ```
+- **tmux**: `brew install tmux` (macOS) / `apt install tmux` (Linux)
+- **Node.js** (for external CLI integrations)
+
+### Optional (Multi-Model)
+
+For multi-model team composition, install these CLI tools:
+
+```bash
+npm install -g @openai/codex       # Codex CLI (code analysis/review)
+npm install -g @google/gemini-cli  # Gemini CLI (design/large-scale analysis)
+```
+
+These are optional — kkirikkiri works with Claude alone.
+
+## Environment Check
+
+Run the environment check script before your first use:
+
+```bash
+bash scripts/check-env.sh
+```
+
+This verifies all required and optional dependencies are properly configured.
+
+## Update
+
+When the plugin is updated, pull the latest version:
+
+```bash
+/plugin update
+```
+
+Restart Claude Code after installing or updating.

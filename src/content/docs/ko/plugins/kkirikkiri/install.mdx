@@ -1,0 +1,59 @@
+---
+title: "끼리끼리 설치"
+description: "끼리끼리 플러그인 설치 방법과 요구사항"
+---
+
+## 설치 방법
+
+### 마켓플레이스에서 설치 (추천)
+
+```bash
+/plugin marketplace add https://github.com/fivetaku/gptaku-plugins
+/plugin install kkirikkiri
+```
+
+### 환경 점검
+
+설치 전 환경이 준비되었는지 확인할 수 있습니다:
+
+```bash
+bash scripts/check-env.sh
+```
+
+## 요구사항
+
+### 필수
+
+- **Claude Code** (최신 버전)
+- **Agent Teams 활성화**:
+  ```json
+  // ~/.claude/settings.json
+  {
+    "env": {
+      "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+    }
+  }
+  ```
+- **tmux**: `brew install tmux` (macOS) / `apt install tmux` (Linux)
+- **Node.js** (외부 CLI 연동용)
+
+### 선택 (멀티 모델)
+
+더 다양한 AI를 팀원으로 활용하려면:
+
+```bash
+npm install -g @openai/codex       # Codex CLI (코드 분석/리뷰)
+npm install -g @google/gemini-cli  # Gemini CLI (디자인/대규모 분석)
+```
+
+없어도 동작합니다. Claude만으로 팀을 구성합니다.
+
+## 업데이트
+
+플러그인이 업데이트되면 아래 명령어로 최신 버전을 받을 수 있습니다:
+
+```bash
+/plugin update
+```
+
+설치/업데이트 후에는 Claude Code를 **재시작**하세요.

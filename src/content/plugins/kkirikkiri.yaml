@@ -1,0 +1,11 @@
+id: kkirikkiri
+name: "끼리끼리"
+nameEn: "kkirikkiri"
+description: "자연어 한마디로 AI 에이전트 팀을 자동 구성하고 실행"
+descriptionEn: "Auto-compose AI agent teams from natural language with multi-model support"
+category: "productivity"
+version: "0.7.0"
+repo: "https://github.com/fivetaku/kkirikkiri"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins kkirikkiri"
+tags: ["multi-agent", "team-builder", "orchestration", "codex", "gemini"]
+featured: true

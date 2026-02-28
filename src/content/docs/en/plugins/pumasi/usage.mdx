@@ -1,0 +1,71 @@
+---
+title: "Pumasi Usage"
+description: "How to use Pumasi for parallel coding with Codex CLI"
+---
+
+## Quick Start
+
+```bash
+/pumasi Build me a Todo app
+```
+
+Claude will plan the architecture, break it into subtasks, and spawn parallel Codex instances to implement everything simultaneously.
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
+| `/pumasi [task description]` | Start parallel coding for a task |
+| `/pumasi` | Interactive menu |
+
+## Natural Language Triggers
+
+- "Use pumasi to build [something]"
+- "Outsource [task] to codex"
+- "Have codex implement [task]"
+
+Pumasi also auto-activates when it detects 3+ independent modules that need simultaneous implementation.
+
+## Example: Building a REST API
+
+```bash
+/pumasi Build a REST API with user auth, posts CRUD, and file uploads
+```
+
+Pumasi will:
+
+1. **Plan**: Claude designs the full API including auth middleware, error handling, and validation
+2. **Decompose**: Splits into independent subtasks — auth module, posts module, upload module
+3. **Setup**: Writes function signatures and requirements for each module
+4. **Execute**: Spawns 3 Codex instances working in parallel
+5. **Verify**: Runs bash-based checks (file exists, type check, imports) with zero token cost
+6. **Integrate**: Checks that modules work together, fixes interface mismatches
+
+## How Verification Works
+
+Each subtask gets auto-generated bash verification gates:
+
+- File existence checks
+- TypeScript type checking
+- Required import/dependency validation
+- Custom assertions based on requirements
+
+These gates run without consuming any tokens — they're pure bash scripts.
+
+## Codex-Specific Optimizations
+
+Since Codex doesn't infer context on its own, Pumasi provides each instance with:
+
+- Absolute file paths
+- Complete function signatures
+- Required import statements
+- Constraints and edge cases
+
+The function body is never written by Claude — only Codex implements the actual code.
+
+## Tips
+
+- Works best when your task has 3+ independent pieces
+- The more parallelizable the work, the bigger the speedup
+- Round-based execution handles dependencies automatically
+- Use for large refactors, multi-module features, or greenfield projects

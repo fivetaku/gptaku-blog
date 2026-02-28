@@ -1,0 +1,47 @@
+---
+title: "Deep Research Introduction"
+description: "Multi-agent deep research system with source verification"
+---
+
+**Deep Research** is an AI-powered multi-agent research system that produces comprehensive reports with source verification. It searches the web, academic papers, and technical docs in parallel, cross-validates claims, and packages everything into structured reports.
+
+## Who Is This For?
+
+- Anyone who needs 20-50+ page comprehensive research reports on a topic
+- Researchers who want cross-validated insights from multiple sources
+- Professionals who need systematic investigation spanning academic papers, industry reports, and news
+- Users who want research results packaged as interactive websites
+
+## How It Works
+
+Deep Research follows a 7-stage pipeline:
+
+1. **Question refinement** — Clarifies research scope through conversation
+2. **Search planning** — Decomposes the topic into 3-5 sub-topics with search strategies
+3. **Parallel collection** — Multi-agent simultaneous search across web, academic, and technical sources
+4. **Source triangulation** — Cross-validates key claims with at least 2 independent sources
+5. **Knowledge synthesis** — Integrates collected information into a logical structure
+6. **Quality assurance** — Hallucination checks, citation verification, completeness review
+7. **Output packaging** — Generates final report, bibliography, and optional website
+
+## Source Quality Grading (A-E)
+
+Every source gets a quality grade:
+
+| Grade | Source Type | Examples |
+|-------|-----------|----------|
+| A | Peer-reviewed, systematic reviews | Nature, Lancet, IEEE |
+| B | Official docs, guidelines | FDA, W3C, WHO |
+| C | Expert opinions, industry reports | Gartner, conference papers |
+| D | Preprints, white papers | arXiv, corporate blogs |
+| E | Anecdotal, speculative | Social media, forums |
+
+## Hallucination Prevention
+
+- All claims require inline citations
+- Chain-of-Verification validates key assertions
+- Contradictions between sources are explicitly flagged
+
+## Session Management
+
+Research sessions save state to `state.json`, so you can pause at any stage and resume later without losing progress.

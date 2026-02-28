@@ -1,0 +1,11 @@
+id: git-teacher
+name: "바르다 깃선생"
+nameEn: "git-teacher"
+description: "비개발자도 Git/GitHub를 쓸 수 있게 해주는 온보딩 플러그인"
+descriptionEn: "Git/GitHub onboarding for non-developers using cloud folder analogy"
+category: "education"
+version: "0.5.0"
+repo: "https://github.com/fivetaku/gptaku-plugins"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins git-teacher"
+tags: ["git", "github", "onboarding", "beginner", "education"]
+featured: false

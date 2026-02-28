@@ -1,0 +1,72 @@
+---
+title: "Vibe Sunsang Usage"
+description: "How to use Vibe Sunsang for AI mentoring and growth tracking"
+---
+
+## Core Features
+
+### 1. Convert Conversations
+
+Convert your Claude Code JSONL logs into readable Markdown:
+
+```bash
+/vibe-sunsang convert              # Convert new conversations only (incremental)
+/vibe-sunsang convert force        # Re-convert everything
+/vibe-sunsang convert projectname  # Convert a specific project only
+```
+
+Converted files include metadata: date, token count, model used, and tools invoked. An `INDEX.md` gives you a bird's-eye view of all conversations.
+
+### 2. Mentoring
+
+Get personalized coaching on your AI collaboration skills. Four modes are available:
+
+| Mode | Trigger | What It Does |
+|------|---------|-------------|
+| **A: Request Quality** | "Coach my requests" | Grades your prompts A-D for clarity and specificity |
+| **B: Anti-Pattern Diagnosis** | "What am I doing wrong?" | Checks 8 common bad habits with concrete examples and fixes |
+| **C: Concept Learning** | "What does this mean?" | Explains concepts from your recent conversations using analogies |
+| **D: Comprehensive** (default) | "Mentor me" | Full review + level assessment + action plan |
+
+### 3. Growth Reports
+
+Generate comprehensive growth reports from your conversation data:
+
+```bash
+# Just say:
+Generate a growth report
+```
+
+A dedicated AI agent analyzes your sessions and produces a report covering:
+
+1. **Basic statistics** — Total sessions, messages, token usage
+2. **Request quality analysis** — Ratio of specific vs. vague requests
+3. **Anti-pattern detection** — Bad habits categorized by type
+4. **Growth indicators** — Tracked by category
+5. **Level assessment** — Your current position on the 5-level scale
+6. **Comparison with previous reports** — Trend analysis over time
+
+## Recommended Routine
+
+### Weekly (15 minutes, every Friday)
+
+```
+1. /vibe-sunsang convert        # Convert this week's conversations
+2. Mentor me                     # Review this week
+3. Pick 1 action item            # Try it next week
+```
+
+### Monthly (30 minutes)
+
+```
+1. /vibe-sunsang convert force  # Full re-convert
+2. Generate a growth report      # Monthly growth report
+3. Compare with last report      # Auto trend analysis
+```
+
+## Tips
+
+- Consistency matters more than frequency — a weekly 15-minute review builds better habits than sporadic deep dives
+- Focus on one action item at a time from your mentoring session
+- Growth reports become more valuable over time as they track trends across months
+- The level system is a guide, not a judgment — everyone starts at Level 1

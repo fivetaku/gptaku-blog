@@ -1,0 +1,49 @@
+---
+title: "Pumasi Installation"
+description: "How to install and set up Pumasi"
+---
+
+## Install from Marketplace
+
+```bash
+# Register marketplace (first time only)
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+
+# Install the plugin
+/plugin install pumasi
+```
+
+## Requirements
+
+- **Claude Code CLI**
+- **[Codex CLI](https://github.com/openai/codex)**: `npm install -g @openai/codex`
+- **Node.js 18+**
+
+### Install Dependencies
+
+```bash
+# Verify Codex CLI is installed
+which codex
+
+# If not installed:
+npm install -g @openai/codex
+
+# Install yaml dependency (first time only)
+cd <plugin-dir>/skills/pumasi && npm install yaml
+```
+
+## Update
+
+When the plugin is updated, pull the latest version:
+
+```bash
+/plugin update
+```
+
+Restart Claude Code after installing or updating.
+
+## Quick Start
+
+```bash
+/pumasi Build me a Todo app
+```

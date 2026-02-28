@@ -1,0 +1,58 @@
+---
+title: "Vibe Sunsang Installation"
+description: "How to install and set up Vibe Sunsang"
+---
+
+## Install from Marketplace
+
+```bash
+# Register marketplace (first time only)
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+
+# Install the plugin
+/plugin install vibe-sunsang
+```
+
+## Requirements
+
+- **[Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code)**
+- **Python 3.8+**
+
+## Update
+
+When the plugin is updated, pull the latest version:
+
+```bash
+/plugin update
+```
+
+Restart Claude Code after installing or updating.
+
+## Quick Start
+
+From any project:
+
+```bash
+/vibe-sunsang start
+```
+
+The onboarding process will:
+
+1. Scan your Claude Code conversation logs (`~/.claude/projects/`)
+2. Assign readable names to discovered projects
+3. Classify workspace types (Builder/Explorer/Designer/Operator)
+4. Convert all JSONL conversations to Markdown
+5. Ask if you want to start mentoring, generate a growth report, or explore later
+
+## Data Storage
+
+All user data lives in `~/vibe-sunsang/`:
+
+```
+~/vibe-sunsang/
+├── config/           # Settings (project mapping, type classification)
+├── conversations/    # Converted conversation Markdown files
+└── exports/          # Growth reports, mentoring results
+```
+
+Plugin code and user data are completely separated — plugin updates never affect your data.

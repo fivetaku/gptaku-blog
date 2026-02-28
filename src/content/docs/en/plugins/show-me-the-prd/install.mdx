@@ -1,0 +1,45 @@
+---
+title: "Show Me The PRD Installation"
+description: "How to install and set up Show Me The PRD"
+---
+
+## Install from Marketplace
+
+```bash
+# Register marketplace (first time only)
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+
+# Install the plugin
+/plugin install show-me-the-prd
+```
+
+## Requirements
+
+- **Claude Code CLI**
+
+That's it. No additional dependencies needed.
+
+### Recommended Plugins (Optional)
+
+For higher-quality research during the interview process, consider installing these companion plugins:
+
+- **docs-guide** — Used for official documentation-based tech research
+- **deep-research** — Used for comprehensive market and trend research
+
+Without these, Show Me The PRD falls back to WebSearch, which works fine for most cases.
+
+## Update
+
+When the plugin is updated, pull the latest version:
+
+```bash
+/plugin update
+```
+
+Restart Claude Code after installing or updating.
+
+## Quick Start
+
+```bash
+/show-me-the-prd I want to build a photo organizer app
+```

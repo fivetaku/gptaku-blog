@@ -1,0 +1,59 @@
+---
+title: "git-teacher Usage"
+description: "How to use git-teacher for Git and GitHub operations"
+---
+
+## Quick Start
+
+You don't need to memorize any commands. Just speak naturally:
+
+| What You Want | What to Say |
+|---------------|-------------|
+| First-time setup | "Set up git for me", "I'm new to git" |
+| Check status | "What's changed?", "Current status?" |
+| Save (Commit) | "Save my work", "Commit", "Save" |
+| Upload (Push) | "Upload it", "Push", "Send to cloud" |
+| Review request (PR) | "Create a PR", "Request review" |
+| Ask about terms | "What's a commit?", "Difference between push and commit?" |
+
+## Slash Commands
+
+```bash
+/git-teacher setup     # Install Git + create project folder
+/git-teacher status    # Check current status
+/git-teacher save      # Save changes (Commit)
+/git-teacher upload    # Upload to GitHub (Push)
+/git-teacher review    # Create a review request (Pull Request)
+/git-teacher help      # Glossary + FAQ
+/git-teacher           # Pick from a menu
+```
+
+## The Five Steps in Detail
+
+### Steps 1-2: Setup + Create Folder (One-Time)
+
+Just like installing Google Drive and creating a shared folder. Say "set up git" and git-teacher handles everything: installing Git, connecting GitHub, and creating your project folder.
+
+### Step 3: Save (Commit)
+
+After editing files, say "save my work." git-teacher packages your changes and labels them with a description. At this point, your work is saved **locally only** — it hasn't been uploaded to the cloud yet.
+
+### Step 4: Upload (Push)
+
+Say "upload it" and your saved changes go to GitHub's cloud. Now anyone with access can see your work.
+
+### Step 5: Review Request (Pull Request)
+
+Say "request a review" to send your changes for teammate approval. This is like Google Docs' "Suggest edits" mode — your teammate sees what you changed and can approve or comment.
+
+## Components
+
+| Type | Name | Role |
+|------|------|------|
+| Command | `/git-teacher` | Slash command (pick action via argument) |
+| Skill | `git-teacher-setup` | Steps 1-2: Install Git + GitHub login + create folder |
+| Skill | `git-teacher-status` | Show current status in plain language |
+| Skill | `git-teacher-save` | Step 3: Save changes (Commit) |
+| Skill | `git-teacher-upload` | Step 4: Upload to GitHub (Push) |
+| Skill | `git-teacher-review` | Step 5: Create review request (Pull Request) |
+| Skill | `git-teacher-help` | Glossary + FAQ |

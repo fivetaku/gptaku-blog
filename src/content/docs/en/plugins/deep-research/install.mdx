@@ -1,0 +1,45 @@
+---
+title: "Deep Research Installation"
+description: "How to install and set up Deep Research"
+---
+
+## Install from Marketplace
+
+```bash
+# Register marketplace (first time only)
+/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git
+
+# Install the plugin
+/plugin install deep-research
+```
+
+## Requirements
+
+- **Claude Code CLI**
+- **Web search capability** (WebSearch built-in or MCP server)
+
+### Recommended MCP Servers (Optional)
+
+For richer search results, install a web search MCP server:
+
+- Firecrawl
+- Google Search MCP
+- Exa Search
+
+Without these, Deep Research uses Claude Code's built-in WebSearch, which works for most use cases.
+
+## Update
+
+When the plugin is updated, pull the latest version:
+
+```bash
+/plugin update
+```
+
+Restart Claude Code after installing or updating.
+
+## Quick Start
+
+```bash
+/deep-research productivity impact of AI code assistants
+```

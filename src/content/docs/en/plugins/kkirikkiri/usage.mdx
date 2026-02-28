@@ -1,0 +1,83 @@
+---
+title: "kkirikkiri Usage"
+description: "How to use kkirikkiri to build AI agent teams"
+---
+
+## Quick Start
+
+```bash
+/kkirikkiri build me a research team
+```
+
+That's it. kkirikkiri will interview you, scan your environment, and assemble a team.
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
+| `/kkirikkiri [task description]` | Start team assembly for a task |
+| `/kkirikkiri` | Interactive menu |
+
+## Natural Language Triggers
+
+You don't need to memorize commands. Just describe what you need:
+
+- "Make me a research team"
+- "I need a dev team to build a REST API"
+- "Assemble a content team to write docs"
+- "Put together an analysis team"
+
+## Example Workflows
+
+### Research Team
+
+```bash
+/kkirikkiri research the latest trends in AI code assistants
+```
+
+kkirikkiri will:
+1. Ask 2-3 clarifying questions about scope and depth
+2. Detect installed tools (Codex CLI, Gemini CLI, etc.)
+3. Propose a team: Lead + 2 Researchers
+4. Show estimated cost and time
+5. Execute after your confirmation
+
+### Development Team
+
+```bash
+/kkirikkiri build a CLI tool that converts CSV to JSON
+```
+
+Creates a Lead + 2 Developers team. The lead plans the architecture while developers implement in parallel.
+
+### Content Team
+
+```bash
+/kkirikkiri write documentation for my API
+```
+
+Assembles a Lead + Writer + Reviewer team. The writer drafts, the reviewer ensures quality.
+
+## Sub-Agents (Errand Runners)
+
+When team members encounter repetitive or parallelizable work, they can spawn smaller AI sub-agents to handle it concurrently. This happens automatically — no configuration needed.
+
+## Saving and Reusing Teams
+
+When a team composition works well, you can save it for later:
+
+```bash
+/kkirikkiri reuse the last research team
+```
+
+kkirikkiri remembers successful team configurations and can re-deploy them instantly.
+
+## Cost Reference
+
+| Team Size | Estimated Time | Cost Level |
+|-----------|---------------|------------|
+| 2-3 members | 5-15 min | Low |
+| 4-5 members | 10-30 min | Medium |
+| 5+ members, multi-round | 30 min - 1 hr | High |
+
+Reduce costs by keeping teams small or leveraging Codex/Gemini CLI for non-lead roles.

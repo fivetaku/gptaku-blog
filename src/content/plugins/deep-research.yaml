@@ -1,0 +1,11 @@
+id: deep-research
+name: "딥리서치"
+nameEn: "Deep Research"
+description: "멀티에이전트 딥리서치 — 소스 검증과 구조화된 리포트 자동 생성"
+descriptionEn: "AI-powered deep research with multi-agent source verification and structured reports"
+category: "productivity"
+version: "0.5.0"
+repo: "https://github.com/fivetaku/gptaku-plugins"
+installCommand: "claude /install-plugin https://github.com/fivetaku/gptaku-plugins deep-research"
+tags: ["research", "multi-agent", "citations", "source-verification", "academic"]
+featured: false

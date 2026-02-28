@@ -1,0 +1,88 @@
+---
+title: "Deep Research Usage"
+description: "How to use Deep Research for comprehensive multi-agent research"
+---
+
+## Quick Start
+
+```bash
+/deep-research productivity impact of AI code assistants
+```
+
+Deep Research will refine your question, plan search strategies, dispatch multi-agent searches, and compile a structured report.
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
+| `/deep-research [topic]` | Start a new research session |
+| `/deep-research resume [id]` | Resume a previous session |
+| `/deep-research status` | Check progress of all sessions |
+| `/deep-research query` | Launch the structured query builder |
+| `/deep-research` | Interactive menu |
+
+## Natural Language Triggers
+
+- "Deep research on [topic]"
+- "Research [topic] for me"
+- "[topic] research"
+
+## Output Structure
+
+After completion, your research outputs are organized in a dedicated directory:
+
+```
+RESEARCH/{topic}_{timestamp}/
+├── state.json                    # Session state (for resume)
+├── README.md                     # Navigation guide
+├── outputs/                      # Final deliverables
+│   ├── 00_executive_summary.md   # Executive summary
+│   ├── 01_full_report/           # Full report
+│   ├── 02_appendices/            # Appendices
+│   └── comparison_data.json      # Comparison data
+├── sources/                      # Source management
+│   ├── sources.jsonl             # Collected sources
+│   ├── bibliography.md           # Bibliography
+│   └── quality_report.md         # Quality assessment
+└── website/                      # (Optional) Web presentation
+    ├── index.html
+    ├── styles.css
+    └── script.js
+```
+
+## Structured Query Builder
+
+For precise research, use the query builder to set conditions up front:
+
+```bash
+/deep-research query
+```
+
+This interactive tool lets you specify:
+- Research scope and boundaries
+- Preferred source types
+- Time range for sources
+- Specific questions to answer
+
+## Pausing and Resuming
+
+Every research session auto-saves its state. If you need to stop mid-research:
+
+1. The session state is saved automatically
+2. Resume later with `/deep-research resume [session-id]`
+3. Check all sessions with `/deep-research status`
+
+## Multi-Agent Search
+
+During the parallel collection phase, 3-5 agents search simultaneously:
+
+- **Web research agent** — Latest news, trends, market data
+- **Academic/technical agent** — Papers, tech specs, official docs
+- **Cross-validation agent** — Fact-checks key claims across sources
+
+## Tips
+
+- Be specific about your research topic for better results
+- Use the query builder for complex, multi-faceted research questions
+- Install MCP search servers for broader source coverage
+- Check the quality report to understand source reliability

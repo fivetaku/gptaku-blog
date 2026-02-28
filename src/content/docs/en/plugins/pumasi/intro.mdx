@@ -1,0 +1,45 @@
+---
+title: "Pumasi Introduction"
+description: "Parallel coding with Claude as PM and Codex CLI workers"
+---
+
+**Pumasi** turns Claude into a project manager that delegates coding to parallel Codex CLI instances. Claude plans, designs interfaces, and verifies — while multiple Codex workers implement simultaneously.
+
+## Who Is This For?
+
+- Developers who need to build 3+ independent modules at once
+- Anyone who wants to save Claude tokens on large-scale coding tasks
+- Users who want to leverage Codex CLI as parallel workers
+- Teams that prefer a PM-style workflow: plan first, then execute
+
+## How It Works
+
+Pumasi follows a 7-step workflow:
+
+1. **Planning** — Claude acts as PM, designing features including "obvious must-haves"
+2. **Analysis** — Breaks work into independent subtasks (dependency-aware round splitting)
+3. **Setup** — Writes function signatures + requirements + dynamic verification gates per subtask
+4. **Execution** — Spawns N parallel Codex CLI instances for simultaneous implementation
+5. **Monitoring** — Waits for completion and checks status
+6. **Verification** — Runs dynamic gates (bash-based, zero tokens) + optional code review
+7. **Integration** — Checks interfaces between subtasks, re-delegates fixes to Codex if needed
+
+```
+User request → Claude PM planning → Task decomposition → Codex x N parallel execution
+                                                              │
+                                        Claude review ← Results ←─┘
+                                              │
+                                        Integration → Done
+```
+
+## Core Principle
+
+Claude never writes function bodies. It only writes signatures and natural-language requirements, then Codex implements. This saves Claude tokens while enabling large-scale work.
+
+## Round-Based Dependency Handling
+
+When subtasks depend on each other, Pumasi splits them into rounds:
+
+- **Round 1**: Shared utilities and models (parallel)
+- **Round 2**: Tasks that use Round 1 results (parallel)
+- **Round 3**: Final integration
